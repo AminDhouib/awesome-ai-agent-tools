@@ -7356,6 +7356,31 @@
         "call-graphs"
       ],
       "notes": "Run `xref -b /path/to/binary mcp` to start a read-only stdio server for one file. Live process inspection requires a separate opt-in."
+    },
+    {
+      "id": "devino-mcp-servers",
+      "name": "Devino MCP Servers",
+      "category": "Communication",
+      "github": "https://github.com/DevinoSolutions/mcp-servers",
+      "website": "https://devino.ca",
+      "stars": 0,
+      "description": "Hosted remote MCP servers with OAuth 2.1 sign-in for email, notifications, scheduling, social posting, uptime monitoring, bookkeeping and custom domains, each with a Cursor plugin and workflow skills",
+      "install": "Gemini CLI: gemini extensions install https://github.com/DevinoSolutions/mcp-servers. Other clients: add a server's URL, e.g. claude mcp add --transport http sendly https://app.sendly.now/api/mcp",
+      "license": "MIT",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-23",
+      "tags": [
+        "remote",
+        "oauth",
+        "email",
+        "notifications",
+        "scheduling",
+        "monitoring"
+      ],
+      "notes": "Nothing runs locally: each server is a hosted Streamable HTTP endpoint. You choose what the assistant may do on each product's OAuth consent screen. Maintained by the Devino Solutions team."
     }
   ]
 }
